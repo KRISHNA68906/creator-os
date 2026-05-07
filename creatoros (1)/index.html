@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CreatorOS — Personal Branding Dashboard</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-mark">C</div>
+      <div>
+        <div class="logo-name">CreatorOS</div>
+        <div class="logo-sub">v2.4 · Pro</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-item active" data-tab="overview"><span class="dot"></span>Overview</a>
+      <a class="nav-item" data-tab="analytics"><span class="dot"></span>Analytics</a>
+      <a class="nav-item" data-tab="planner"><span class="dot"></span>Content Planner</a>
+      <a class="nav-item" data-tab="deals"><span class="dot"></span>Brand Deals</a>
+      <a class="nav-item" data-tab="revenue"><span class="dot"></span>Revenue</a>
+      <a class="nav-item" data-tab="ai"><span class="dot"></span>AI Caption Lab</a>
+    </nav>
+
+    <div class="upgrade-card">
+      <div class="upgrade-title">Boost Reach</div>
+      <p>Unlock AI thumbnail A/B testing in CreatorOS Studio.</p>
+      <button class="btn-ghost">Try Studio →</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="hello">Welcome back, Maya ✨</div>
+        <div class="muted">Here's how your channel is performing this week.</div>
+      </div>
+      <div class="topbar-right">
+        <div class="search">
+          <input placeholder="Search videos, sponsors, drafts…" />
+        </div>
+        <button class="btn-primary">+ New Post</button>
+        <div class="avatar">M</div>
+      </div>
+    </header>
+
+    <!-- OVERVIEW -->
+    <section class="tab" id="tab-overview">
+      <div class="kpi-grid">
+        <div class="kpi card">
+          <div class="kpi-label">Subscribers</div>
+          <div class="kpi-value">428,902</div>
+          <div class="kpi-delta up">▲ 4.8% this week</div>
+          <svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none"><polyline points="0,22 10,18 20,20 30,12 40,15 50,8 60,11 70,5 80,9 90,3 100,6"/></svg>
+        </div>
+        <div class="kpi card">
+          <div class="kpi-label">Watch Time (hrs)</div>
+          <div class="kpi-value">86,431</div>
+          <div class="kpi-delta up">▲ 12.1%</div>
+          <svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none"><polyline points="0,18 10,20 20,14 30,16 40,10 50,12 60,7 70,9 80,4 90,6 100,2"/></svg>
+        </div>
+        <div class="kpi card">
+          <div class="kpi-label">Revenue (MTD)</div>
+          <div class="kpi-value">$24,580</div>
+          <div class="kpi-delta up">▲ 9.4%</div>
+          <svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none"><polyline points="0,25 10,21 20,23 30,17 40,19 50,12 60,15 70,9 80,12 90,5 100,7"/></svg>
+        </div>
+        <div class="kpi card">
+          <div class="kpi-label">Engagement</div>
+          <div class="kpi-value">7.32%</div>
+          <div class="kpi-delta down">▼ 0.4%</div>
+          <svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none"><polyline points="0,10 10,12 20,9 30,14 40,11 50,16 60,13 70,18 80,15 90,20 100,17"/></svg>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h3>Channel Growth</h3>
+            <div class="chips">
+              <span class="chip active">7D</span><span class="chip">30D</span><span class="chip">90D</span><span class="chip">1Y</span>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <svg id="growthChart" viewBox="0 0 600 240" preserveAspectRatio="none"></svg>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>Audience Mix</h3><span class="muted">Last 30 days</span></div>
+          <div class="donut-wrap">
+            <svg viewBox="0 0 120 120" class="donut">
+              <circle cx="60" cy="60" r="48" class="donut-track"/>
+              <circle cx="60" cy="60" r="48" class="donut-seg s1" stroke-dasharray="120 301" stroke-dashoffset="0"/>
+              <circle cx="60" cy="60" r="48" class="donut-seg s2" stroke-dasharray="80 301" stroke-dashoffset="-120"/>
+              <circle cx="60" cy="60" r="48" class="donut-seg s3" stroke-dasharray="60 301" stroke-dashoffset="-200"/>
+              <circle cx="60" cy="60" r="48" class="donut-seg s4" stroke-dasharray="41 301" stroke-dashoffset="-260"/>
+              <text x="60" y="58" class="donut-num">428k</text>
+              <text x="60" y="74" class="donut-lbl">followers</text>
+            </svg>
+            <ul class="legend">
+              <li><span class="sw s1"></span>YouTube <em>40%</em></li>
+              <li><span class="sw s2"></span>Instagram <em>27%</em></li>
+              <li><span class="sw s3"></span>TikTok <em>20%</em></li>
+              <li><span class="sw s4"></span>X / Threads <em>13%</em></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>Top Performing Videos</h3><a class="muted link">View all →</a></div>
+          <div class="video-list">
+            <div class="video-row">
+              <div class="thumb t1"><span class="play">▶</span></div>
+              <div class="vinfo"><div class="vtitle">I Edited a Film in 24 Hours</div><div class="muted">Posted 3d ago · 12:04</div></div>
+              <div class="vstat"><b>1.2M</b><span class="muted">views</span></div>
+              <div class="vstat"><b>9.1%</b><span class="muted">CTR</span></div>
+            </div>
+            <div class="video-row">
+              <div class="thumb t2"><span class="play">▶</span></div>
+              <div class="vinfo"><div class="vtitle">My Daily Studio Setup 2026</div><div class="muted">Posted 6d ago · 8:42</div></div>
+              <div class="vstat"><b>684K</b><span class="muted">views</span></div>
+              <div class="vstat"><b>7.4%</b><span class="muted">CTR</span></div>
+            </div>
+            <div class="video-row">
+              <div class="thumb t3"><span class="play">▶</span></div>
+              <div class="vinfo"><div class="vtitle">Color Grading Like a Pro</div><div class="muted">Posted 1w ago · 15:21</div></div>
+              <div class="vstat"><b>421K</b><span class="muted">views</span></div>
+              <div class="vstat"><b>6.8%</b><span class="muted">CTR</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>Active Brand Deals</h3><span class="badge">3 live</span></div>
+          <div class="deal">
+            <div class="deal-logo" style="background:linear-gradient(135deg,#ff6b6b,#ffa94d)">N</div>
+            <div class="deal-info"><b>Notion</b><div class="muted">Integration video · Due Nov 18</div></div>
+            <div class="deal-amt">$8,000</div>
+          </div>
+          <div class="deal">
+            <div class="deal-logo" style="background:linear-gradient(135deg,#7c5cff,#5fa8ff)">S</div>
+            <div class="deal-info"><b>Squarespace</b><div class="muted">Short + dedicated · Due Nov 22</div></div>
+            <div class="deal-amt">$5,500</div>
+          </div>
+          <div class="deal">
+            <div class="deal-logo" style="background:linear-gradient(135deg,#1ed28b,#0fb6a4)">A</div>
+            <div class="deal-info"><b>Audible</b><div class="muted">Mid-roll · Due Dec 02</div></div>
+            <div class="deal-amt">$3,200</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANALYTICS -->
+    <section class="tab hidden" id="tab-analytics">
+      <div class="card">
+        <div class="card-head"><h3>Watch Time vs Views</h3><div class="chips"><span class="chip active">Weekly</span><span class="chip">Monthly</span></div></div>
+        <div class="chart-wrap"><svg id="analyticsChart" viewBox="0 0 600 260" preserveAspectRatio="none"></svg></div>
+      </div>
+      <div class="grid-3">
+        <div class="card stat-card"><div class="kpi-label">Avg View Duration</div><div class="kpi-value">6:42</div><div class="kpi-delta up">▲ 11%</div></div>
+        <div class="card stat-card"><div class="kpi-label">Impressions</div><div class="kpi-value">12.4M</div><div class="kpi-delta up">▲ 8%</div></div>
+        <div class="card stat-card"><div class="kpi-label">Subscribers Gained</div><div class="kpi-value">+18,402</div><div class="kpi-delta up">▲ 22%</div></div>
+      </div>
+    </section>
+
+    <!-- PLANNER -->
+    <section class="tab hidden" id="tab-planner">
+      <div class="card">
+        <div class="card-head"><h3>Content Planner</h3><button class="btn-primary">+ Add Idea</button></div>
+        <div class="board" id="board"></div>
+      </div>
+    </section>
+
+    <!-- DEALS -->
+    <section class="tab hidden" id="tab-deals">
+      <div class="card">
+        <div class="card-head"><h3>Brand Deal Pipeline</h3><span class="muted">$42,300 in flight</span></div>
+        <table class="tbl">
+          <thead><tr><th>Brand</th><th>Format</th><th>Status</th><th>Due</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><td><b>Notion</b></td><td>Integration</td><td><span class="pill p-live">Live</span></td><td>Nov 18</td><td>$8,000</td></tr>
+            <tr><td><b>Squarespace</b></td><td>Short + Dedicated</td><td><span class="pill p-edit">Editing</span></td><td>Nov 22</td><td>$5,500</td></tr>
+            <tr><td><b>Audible</b></td><td>Mid-roll</td><td><span class="pill p-pitch">Pitched</span></td><td>Dec 02</td><td>$3,200</td></tr>
+            <tr><td><b>Adobe</b></td><td>Tutorial Series</td><td><span class="pill p-neg">Negotiating</span></td><td>Dec 10</td><td>$15,000</td></tr>
+            <tr><td><b>Logitech</b></td><td>Unboxing</td><td><span class="pill p-pitch">Pitched</span></td><td>Dec 18</td><td>$4,800</td></tr>
+            <tr><td><b>Riverside</b></td><td>Podcast Promo</td><td><span class="pill p-edit">Editing</span></td><td>Dec 20</td><td>$5,800</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- REVENUE -->
+    <section class="tab hidden" id="tab-revenue">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>Revenue Streams</h3><span class="muted">YTD</span></div>
+          <div class="bars" id="revBars"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Monthly Trend</h3></div>
+          <div class="chart-wrap"><svg id="revChart" viewBox="0 0 600 240" preserveAspectRatio="none"></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI CAPTIONS -->
+    <section class="tab hidden" id="tab-ai">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>AI Caption Generator</h3><span class="badge ai">✦ Lab</span></div>
+          <label class="lbl">Video Topic</label>
+          <input id="aiTopic" class="input" placeholder="e.g. behind-the-scenes of my studio setup" />
+          <label class="lbl">Tone</label>
+          <div class="chips chips-input" id="toneChips">
+            <span class="chip active">Energetic</span><span class="chip">Cinematic</span><span class="chip">Witty</span><span class="chip">Inspiring</span>
+          </div>
+          <label class="lbl">Platform</label>
+          <div class="chips chips-input" id="platformChips">
+            <span class="chip active">YouTube</span><span class="chip">Instagram</span><span class="chip">TikTok</span>
+          </div>
+          <button class="btn-primary full" id="genBtn">✨ Generate Captions</button>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Suggestions</h3><span class="muted" id="genCount">0 generated</span></div>
+          <div id="aiResults" class="ai-results">
+            <div class="empty">Your AI-generated captions will appear here.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
